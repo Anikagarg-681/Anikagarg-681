@@ -18,22 +18,18 @@ I don't believe learning ends with understanding a concept. I believe in taking 
 
 ## What I'm Exploring
 
-\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>01 · Artificial Intelligence\</h3>       Machine Learning\<br/>       Deep Learning\<br/>       NLP · Generative AI · RAG     \</td>     \<td width="50%" valign="top">       \<h3>02 · Cybersecurity\</h3>       Ethical Hacking\<br/>       Web Application Security\<br/>       OWASP · Vulnerability Analysis     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>03 · Software Engineering\</h3>       Algorithms\<br/>       Problem Solving\<br/>       Application Development     \</td>     \<td width="50%" valign="top">       \<h3>04 · Data & Intelligent Systems\</h3>       Data Engineering\<br/>       Data Processing\<br/>       Intelligent Systems     \</td>   \</tr> \</table>
+<table>   <tr>     <td width="50%" valign="top">       <h3>01 · Artificial Intelligence\</h3>       Machine Learning\<br/>       Deep Learning\<br/>       NLP · Generative AI · RAG     </td>     <td width="50%" valign="top">       <h3>02 · Cybersecurity\</h3>       Ethical Hacking\<br/>       Web Application Security\<br/>       OWASP · Vulnerability Analysis     </td>   </tr>   <tr>     <td width="50%" valign="top">       <h3>03 · Software Engineering\</h3>       Algorithms\<br/>       Problem Solving\<br/>       Application Development     \</td>     \<td width="50%" valign="top">       \<h3>04 · Data & Intelligent Systems\</h3>       Data Engineering\<br/>       Data Processing\<br/>       Intelligent Systems     </td>   </tr> </table>
 
 ---
 
 ## The Tools I Explore
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,git,github,vscode\&theme=dark)" alt="Python, Git, GitHub and VS Code" />
-\</p>
+<p align="center">   <img src="[https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,git,github,vscode\&theme=dark)" alt="Python, Git, GitHub and VS Code" /> \</p>
 
 ---
 
-\<p align="center">   \<i>Curious by nature. Experimental by choice. Always evolving.\</i> \</p>
+<p align="center">   <i>Curious by nature. Experimental by choice. Always evolving.</i> </p>
 
-\<p align="center">   \<b>NEVER STOP WONDERING. NEVER STOP EXPLORING.\</b> \</p>
+<p align="center">   <b>NEVER STOP WONDERING. NEVER STOP EXPLORING.</b> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=8B5CF6&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=8B5CF6\&height=3\&section=footer)" width="100%" alt="" />
-\</p>
+<p align="center">   <img src="[https://capsule-render.vercel.app/api?type=rect&color=8B5CF6&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=8B5CF6\&height=3\&section=footer)" width="100%" alt="" /> \</p>

@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="assets/profile-banner.png"
-       width="100%"
-       alt="Anika Garg — Question everything. Build something.">
-</p>
-
 
 # Anika Garg
 

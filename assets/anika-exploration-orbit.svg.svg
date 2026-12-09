@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">Fields of Exploration — Anika Garg</title>
+  <desc id="desc">A violet orbital map connecting four areas of curiosity: artificial intelligence, cybersecurity, software engineering, and data and intelligent systems.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d1230"/>
+      <stop offset="1" stop-color="#10121d"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4c7ff"/>
+      <stop offset=".48" stop-color="#bd78ff"/>
+      <stop offset="1" stop-color="#7935d4"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a45d6" stop-opacity=".25"/>
+      <stop offset=".5" stop-color="#d6a5ff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#8a45d6" stop-opacity=".25"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <style>
+      .eyebrow{font:600 14px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#c99aff}
+      .heading{font:700 25px 'Segoe UI',Arial,sans-serif;fill:#f7f0ff}
+      .sub{font:400 16px 'Segoe UI',Arial,sans-serif;fill:#c9bdd8}
+      .num{font:700 15px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#d9b5ff}
+      .core{font:700 23px 'Segoe UI',Arial,sans-serif;fill:#fff}
+      .coreSub{font:500 12px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#d7b8f5}
+      .tiny{font:500 12px 'Segoe UI',Arial,sans-serif;fill:#9f8bb5;letter-spacing:1px}
+    </style>
+  </defs>
+
+  <rect width="1200" height="690" rx="24" fill="#0b0b12"/>
+  <circle cx="600" cy="345" r="260" fill="#7629bd" opacity=".09" filter="url(#soft)"/>
+  <path d="M52 100H1148" stroke="#453052" stroke-width="1"/>
+  <text x="600" y="55" text-anchor="middle" class="eyebrow">02 / FIELDS OF EXPLORATION</text>
+  <text x="600" y="84" text-anchor="middle" class="tiny">FOUR DIRECTIONS. ONE CURIOUS MIND.</text>
+
+  <!-- orbital paths -->
+  <ellipse cx="600" cy="380" rx="430" ry="205" fill="none" stroke="#6e3c91" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 10" transform="rotate(-13 600 380)"/>
+  <ellipse cx="600" cy="380" rx="300" ry="145" fill="none" stroke="#a76be0" stroke-opacity=".25" stroke-width="1.2" transform="rotate(25 600 380)"/>
+  <path d="M462 232 C505 274 505 455 462 504" fill="none" stroke="#a76be0" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <path d="M738 232 C695 274 695 455 738 504" fill="none" stroke="#a76be0" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <path d="M462 232 C535 185 665 185 738 232" fill="none" stroke="#8d58b8" stroke-opacity=".28" stroke-width="1.2"/>
+  <path d="M462 504 C535 551 665 551 738 504" fill="none" stroke="#8d58b8" stroke-opacity=".28" stroke-width="1.2"/>
+  <circle cx="600" cy="206" r="2.5" fill="#c99aff" opacity=".75"/>
+  <circle cx="600" cy="530" r="2.5" fill="#c99aff" opacity=".75"/>
+
+  <!-- top left node -->
+  <g>
+    <rect x="72" y="145" width="390" height="174" rx="18" fill="url(#panel)" stroke="#b879f2" stroke-width="1.6"/>
+    <rect x="72" y="145" width="5" height="174" rx="2" fill="#d7a7ff"/>
+    <text x="102" y="183" class="num">01  /  THINK</text>
+    <text x="102" y="222" class="heading">Artificial Intelligence</text>
+    <text x="102" y="256" class="sub">Machine Learning · Deep Learning</text>
+    <text x="102" y="283" class="sub">NLP · Generative AI · RAG</text>
+    <circle cx="462" cy="232" r="5" fill="#e5c7ff" filter="url(#glow)"/>
+  </g>
+
+  <!-- top right node -->
+  <g>
+    <rect x="738" y="145" width="390" height="174" rx="18" fill="url(#panel)" stroke="#a875e8" stroke-width="1.6"/>
+    <rect x="1123" y="145" width="5" height="174" rx="2" fill="#bd91ff"/>
+    <text x="768" y="183" class="num">02  /  DEFEND</text>
+    <text x="768" y="222" class="heading">Cybersecurity</text>
+    <text x="768" y="256" class="sub">Ethical Hacking · Web Application Security</text>
+    <text x="768" y="283" class="sub">OWASP · Vulnerability Analysis</text>
+    <circle cx="738" cy="232" r="5" fill="#e5c7ff" filter="url(#glow)"/>
+  </g>
+
+  <!-- open negative space: no central logo or text; the four fields stand on their own -->
+
+  <!-- bottom left node -->
+  <g>
+    <rect x="72" y="417" width="390" height="174" rx="18" fill="url(#panel)" stroke="#a875e8" stroke-width="1.6"/>
+    <rect x="72" y="417" width="5" height="174" rx="2" fill="#bd91ff"/>
+    <text x="102" y="455" class="num">03  /  ENGINEER</text>
+    <text x="102" y="494" class="heading">Software Engineering</text>
+    <text x="102" y="528" class="sub">Algorithms · Problem Solving</text>
+    <text x="102" y="555" class="sub">Application Development</text>
+    <circle cx="462" cy="504" r="5" fill="#e5c7ff" filter="url(#glow)"/>
+  </g>
+
+  <!-- bottom right node -->
+  <g>
+    <rect x="738" y="417" width="390" height="174" rx="18" fill="url(#panel)" stroke="#b879f2" stroke-width="1.6"/>
+    <rect x="1123" y="417" width="5" height="174" rx="2" fill="#d7a7ff"/>
+    <text x="768" y="455" class="num">04  /  CONNECT</text>
+    <text x="768" y="494" class="heading">Data &amp; Intelligent Systems</text>
+    <text x="768" y="528" class="sub">Data Engineering · Data Processing</text>
+    <text x="768" y="555" class="sub">Intelligent Systems</text>
+    <circle cx="738" cy="504" r="5" fill="#e5c7ff" filter="url(#glow)"/>
+  </g>
+
+  <path d="M52 625H1148" stroke="#453052" stroke-width="1"/>
+  <text x="600" y="658" text-anchor="middle" class="eyebrow">CURIOUS BY NATURE  ·  EXPERIMENTAL BY CHOICE  ·  ALWAYS EVOLVING</text>
+</svg>

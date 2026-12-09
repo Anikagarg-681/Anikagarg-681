@@ -1,16 +1,21 @@
-## Hi there 👋
+# Anika Garg
 
-<!--
-**Anikagarg-681/Anikagarg-681** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3>Question everything. Build something.</h3>
 
-Here are some ideas to get you started:
+I'm a student, curious builder, and technology enthusiast exploring how ideas turn into working systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how things work, experimenting with different approaches, and building projects that challenge my thinking.
+
+I don't believe learning ends with understanding a concept. I believe in taking that concept, building something with it, breaking things, learning from mistakes, and trying again.
+
+---
+
+## What I'm exploring
+
+| Area | Interests |
+|---|---|
+| Artificial Intelligence | Machine Learning, NLP, intelligent systems |
+| AI Engineering | RAG, embeddings, retrieval pipelines |
+| Cybersecurity | Ethical Hacking, Web Application Security, OWASP, Vulnerability Analysis |
+| Software Engineering | Algorithms, problem solving, application development |
+| Experimentation | Prototypes, independent projects, new ideas |

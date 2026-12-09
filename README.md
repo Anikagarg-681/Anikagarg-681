@@ -26,49 +26,16 @@
 
 <br/>
 
-<h2 align="center">02 · FIELDS OF EXPLORATION</h2>
-
-<table width="100%" border="1" cellpadding="14" cellspacing="8">
-  <tr>
-    <td width="50%" bgcolor="#21152E" valign="top">
-      <h2>01</h2>
-      <h3>Artificial Intelligence</h3>
-      Machine Learning<br/>
-      Deep Learning<br/>
-      NLP · Generative AI · RAG
-    </td>
-    <td width="50%" bgcolor="#21152E" valign="top">
-      <h2>02</h2>
-      <h3>Cybersecurity</h3>
-      Ethical Hacking<br/>
-      Web Application Security<br/>
-      OWASP · Vulnerability Analysis
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" bgcolor="#21152E" valign="top">
-      <h2>03</h2>
-      <h3>Software Engineering</h3>
-      Algorithms<br/>
-      Problem Solving<br/>
-      Application Development
-    </td>
-    <td width="50%" bgcolor="#21152E" valign="top">
-      <h2>04</h2>
-      <h3>Data & Intelligent Systems</h3>
-      Data Engineering<br/>
-      Data Processing<br/>
-      Intelligent Systems
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/anika-exploration-orbit.svg" width="100%" alt="Anika's Fields of Exploration"/>
+</p>
 
 <br/>
 
 ---
 
 <p align="center">
-  <i>Curious by nature. Experimental by choice. Always evolving.</i>
+
 </p>
 
 <h2 align="center">NEVER STOP WONDERING.</h2>

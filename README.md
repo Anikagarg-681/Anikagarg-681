@@ -14,8 +14,7 @@ I don't believe learning ends with understanding a concept. I believe in taking 
 
 | Area | Interests |
 |---|---|
-| Artificial Intelligence | Machine Learning, NLP, intelligent systems |
-| AI Engineering | RAG, embeddings, retrieval pipelines |
+| Artificial Intelligence | Machine Learning, Deep Learning, NLP, Generative AI, RAG |
 | Cybersecurity | Ethical Hacking, Web Application Security, OWASP, Vulnerability Analysis |
-| Software Engineering | Algorithms, problem solving, application development |
-| Experimentation | Prototypes, independent projects, new ideas |
+| Software Engineering | Algorithms, Problem Solving, Application Development |
+| Data & Intelligent Systems | Data Engineering, Data Processing, Intelligent Systems |

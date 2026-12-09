@@ -1,8 +1,8 @@
-\<!-- ANIKA GARG | GITHUB PROFILE -->
+<!-- ANIKA GARG | GITHUB PROFILE -->
 
-\<p align="center">   \<img src="./assets/anika-github-banner.png" width="100%" alt="Anika Garg — Never Stop Wondering. Never Stop Exploring." /> \</p>
+<p align="center">   <img src="./assets/anika-github-banner.png" width="100%" alt="Anika Garg — Never Stop Wondering. Never Stop Exploring." /> \</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=B68AFF&center=true&vCenter=true&width=650&lines=Curious+by+nature.;Experimental+by+choice.;Always+evolving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&pause=1200\&color=B68AFF\&center=true\&vCenter=true\&width=650\&lines=Curious+by+nature.;Experimental+by+choice.;Always+evolving)." alt="Curious by nature. Experimental by choice. Always evolving." /> \</p>
+<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=B68AFF&center=true&vCenter=true&width=650&lines=Curious+by+nature.;Experimental+by+choice.;Always+evolving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&pause=1200\&color=B68AFF\&center=true\&vCenter=true\&width=650\&lines=Curious+by+nature.;Experimental+by+choice.;Always+evolving)." alt="Curious by nature. Experimental by choice. Always evolving." /> \</p>
 
 ---
 

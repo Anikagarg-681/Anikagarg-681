@@ -78,16 +78,10 @@ Data Engineering · Data Processing · Intelligent Systems
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anikagarg-681&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=A855F7&icon_color=A855F7&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anikagarg-681&layout=compact&hide_border=true&bg_color=0d1117&title_color=A855F7&text_color=c9d1d9" />
+  <img src="assets/contributions.svg" alt="Contribution dots" width="95%"/>
 </p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/A855F7/Anikagarg-681" alt="Contribution chart" width="95%"/>
-</p>
-
-<div align="center">
 
 **Curious by nature · Experimental by choice · Always evolving**
 
 </div>
+

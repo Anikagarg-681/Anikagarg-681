@@ -1,32 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=240&section=header&text=Never%20Stop%20Exploring&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Curiosity%20into%20questions.%20Questions%20into%20experiments.&descSize=17&descAlignY=62" width="100%"/>
+<img src="assets/banner.svg" alt="Never Stop Exploring" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=700&lines=AI+%2F+ML+%C2%B7+RAG+%C2%B7+NLP;Cybersecurity+%C2%B7+Web+App+Security;Software+Engineering+%C2%B7+Data+Systems" alt="Typing intro"/>
-</a>
+<br/>
 
-<br/><br/>
-
-<a href="https://github.com/Anikagarg-681"><img src="https://img.shields.io/badge/GitHub-Anikagarg--681-A855F7?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/Anikagarg-681?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white"/></a>
+<a href="https://github.com/Anikagarg-681?tab=repositories"><img src="https://img.shields.io/badge/Repositories-A855F7?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%"/>
 
 ## Who Am I
 
 ```text
 name     : Anika Garg
 status   : Student, curious builder, technology enthusiast
-focus    : Machine Learning, RAG systems, Web Application Security
 approach : Understand it. Build it. Break it. Learn. Repeat.
 ```
 
 I like understanding how things work, trying different approaches, and building projects that challenge my thinking. Learning doesn't end at understanding a concept: I take it, build something with it, break it, learn from the mistakes, and try again.
 
-<br/>
+<img src="assets/divider.svg" width="100%"/>
 
 ## Focus Areas
 
@@ -61,7 +55,7 @@ Data Engineering · Data Processing · Intelligent Systems
 </tr>
 </table>
 
-<br/>
+<img src="assets/divider.svg" width="100%"/>
 
 ## Featured Projects
 
@@ -78,7 +72,7 @@ Data Engineering · Data Processing · Intelligent Systems
 
 **email-spam-detection**: end-to-end spam detection using NLP, TF-IDF, and Logistic Regression, with a reusable inference pipeline.
 
-<br/>
+<img src="assets/divider.svg" width="100%"/>
 
 ## GitHub Stats
 
@@ -91,12 +85,8 @@ Data Engineering · Data Processing · Intelligent Systems
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anikagarg-681&bg_color=0d1117&color=A855F7&line=7C3AED&point=ffffff&area=true&hide_border=true" width="95%"/>
 </p>
 
-<br/>
-
 <div align="center">
 
 **Curious by nature · Experimental by choice · Always evolving**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=100&section=footer" width="100%"/>
 
 </div>

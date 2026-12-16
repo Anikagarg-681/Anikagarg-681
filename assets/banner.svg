@@ -9,18 +9,19 @@
       <stop offset="0" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#c084fc"/>
     </linearGradient>
-    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e9d5ff"/>
-      <stop offset="1" stop-color="#9333ea"/>
-    </linearGradient>
     <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#a855f7" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#e9d5ff"/>
+      <stop offset="1" stop-color="#a855f7"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#a855f7" stroke-opacity="0.07" stroke-width="1"/>
@@ -43,63 +44,38 @@
     <circle cx="100" cy="285" r="1.2"><animate attributeName="opacity" values="1;0.1;1" dur="3.2s" repeatCount="indefinite"/></circle>
   </g>
 
-  <circle cx="165" cy="160" r="110" fill="url(#glow)"/>
-  <circle cx="165" cy="160" r="88" fill="none" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.5"/>
-  <circle cx="165" cy="160" r="72" fill="none" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 8">
+  <circle cx="165" cy="160" r="115" fill="url(#glow)"/>
+  <circle cx="165" cy="160" r="95" fill="none" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="165" cy="160" r="70" fill="none" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 8">
     <animateTransform attributeName="transform" type="rotate" from="360 165 160" to="0 165 160" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="165" cy="160" r="45" fill="none" stroke="#e9d5ff" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="2 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 165 160" to="360 165 160" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="165" cy="160" r="16" fill="url(#core)">
+    <animate attributeName="r" values="14;19;14" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="165" cy="160" r="30" fill="#a855f7" fill-opacity="0.25">
+    <animate attributeName="r" values="24;38;24" dur="2.4s" repeatCount="indefinite"/>
   </circle>
   <g>
     <animateTransform attributeName="transform" type="rotate" from="0 165 160" to="360 165 160" dur="9s" repeatCount="indefinite"/>
-    <circle cx="253" cy="160" r="6" fill="#e9d5ff"/>
-    <circle cx="253" cy="160" r="12" fill="#a855f7" fill-opacity="0.4">
+    <circle cx="260" cy="160" r="6" fill="#e9d5ff"/>
+    <circle cx="260" cy="160" r="12" fill="#a855f7" fill-opacity="0.4">
       <animate attributeName="r" values="8;15;8" dur="1.6s" repeatCount="indefinite"/>
     </circle>
   </g>
   <g>
     <animateTransform attributeName="transform" type="rotate" from="360 165 160" to="0 165 160" dur="14s" repeatCount="indefinite"/>
-    <circle cx="165" cy="72" r="4" fill="#818cf8"/>
+    <circle cx="165" cy="90" r="5" fill="#818cf8"/>
   </g>
-  <text x="165" y="193" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="100" font-weight="800" fill="url(#logo)">A</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="120 165 160" to="480 165 160" dur="20s" repeatCount="indefinite"/>
+    <circle cx="165" cy="65" r="4" fill="#f0abfc"/>
+  </g>
 
-  <text x="330" y="92" font-family="'Courier New', monospace" font-size="14" letter-spacing="4" fill="#c084fc">ENGINEERING · EXPERIMENTS · CURIOSITY</text>
+  <text x="330" y="92" font-family="'Courier New', monospace" font-size="14" letter-spacing="4" fill="#c084fc">BUILD · BREAK · LEARN · REPEAT</text>
   <rect x="330" y="104" width="60" height="3" fill="#a855f7">
     <animate attributeName="width" values="60;220;60" dur="4s" repeatCount="indefinite"/>
   </rect>
-  <text x="328" y="170" font-family="'Segoe UI', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#title)">NEVER STOP</text>
-  <text x="328" y="238" font-family="'Segoe UI', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#title)">EXPLORING.</text>
-
-  <g font-family="'Courier New', monospace" font-size="17" letter-spacing="2" fill="#e9d5ff">
-    <text x="330" y="283" opacity="1">&gt; AI · ML · RAG · NLP
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.25;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="330" y="283" opacity="0">&gt; CYBERSECURITY · OWASP
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="330" y="283" opacity="0">&gt; SOFTWARE ENGINEERING
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="330" y="283" opacity="0">&gt; DATA &amp; INTELLIGENT SYSTEMS
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-  </g>
-
-  <g stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
-    <line x1="840" y1="90" x2="930" y2="195"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.6s" repeatCount="indefinite"/></line>
-    <line x1="930" y1="195" x2="1020" y2="105"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.9s" repeatCount="indefinite"/></line>
-    <line x1="1020" y1="105" x2="1100" y2="225"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.4s" repeatCount="indefinite"/></line>
-    <line x1="1020" y1="105" x2="1160" y2="75"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2.2s" repeatCount="indefinite"/></line>
-    <line x1="930" y1="195" x2="890" y2="275"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.7s" repeatCount="indefinite"/></line>
-    <line x1="930" y1="195" x2="1100" y2="225"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2.5s" repeatCount="indefinite"/></line>
-    <line x1="840" y1="90" x2="1020" y2="105"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2s" repeatCount="indefinite"/></line>
-    <line x1="1100" y1="225" x2="1170" y2="285"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.5s" repeatCount="indefinite"/></line>
-  </g>
-  <g fill="#e9d5ff">
-    <circle cx="840" cy="90" r="6"><animate attributeName="r" values="5;8;5" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="930" cy="195" r="8"><animate attributeName="r" values="7;11;7" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="1020" cy="105" r="7"><animate attributeName="r" values="6;9;6" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="1100" cy="225" r="6"><animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1160" cy="75" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="890" cy="275" r="5"><animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="1170" cy="285" r="4"><animate attributeName="r" values="3;6;3" dur="2.9s" repeatCount="indefinite"/></circle>
-  </g>
-</svg>
+  <text x="328" y="170" font-family="'Segoe UI', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#title)">NEVER

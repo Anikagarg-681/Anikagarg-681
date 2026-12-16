@@ -1,4 +1,4 @@
-import json, os, sys, random, datetime, urllib.request
+import json, os, datetime, urllib.request
 from collections import OrderedDict
 
 LOGIN = os.environ.get("GH_LOGIN", "Anikagarg-681")
@@ -30,9 +30,26 @@ def fetch():
     return cal["totalContributions"], days
 
 def nice_max(v):
-    for s in (4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 60, 80, 100):
+    for s in (4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 60, 80, 100, 120, 150, 200, 250, 300, 400, 500):
         if v <= s: return s
-    return int(v) + 10
+    return int(v * 1.2)
+
+def smooth(pts):
+    n = len(pts)
+    if n < 3:
+        return "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    h = [xs[i+1] - xs[i] for i in range(n-1)]
+    d = [(ys[i+1] - ys[i]) / h[i] for i in range(n-1)]
+    m = [d[0]] + [0.0] * (n - 2) + [d[-1]]
+    for i in range(1, n - 1):
+        m[i] = 0.0 if d[i-1] * d[i] <= 0 else 2 * d[i-1] * d[i] / (d[i-1] + d[i])
+    path = f"M{xs[0]:.1f},{ys[0]:.1f}"
+    for i in range(n - 1):
+        c1x = xs[i] + h[i] / 3; c1y = ys[i] + m[i] * h[i] / 3
+        c2x = xs[i+1] - h[i] / 3; c2y = ys[i+1] - m[i+1] * h[i] / 3
+        path += f" C{c1x:.1f},{c1y:.1f} {c2x:.1f},{c2y:.1f} {xs[i+1]:.1f},{ys[i+1]:.1f}"
+    return path
 
 def render(total, days):
     months = OrderedDict()
@@ -40,76 +57,66 @@ def render(total, days):
         months.setdefault(date[:7], []).append((date, n))
     keys = list(months.keys())[-12:]
     names = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+    totals = [sum(n for _, n in months[k]) for k in keys]
+    active = [sum(1 for _, n in months[k] if n > 0) for k in keys]
 
-    W, H = 1000, 452
-    L, R, T, B = 74, 36, 110, 96
+    W, H = 1000, 470
+    L, R, T, B = 64, 40, 128, 96
     pw, ph = W - L - R, H - T - B
     colw = pw / len(keys)
-
-    maxday = max((n for k in keys for _, n in months[k]), default=1) or 1
-    ymax = nice_max(maxday)
-    totals = [sum(n for _, n in months[k]) for k in keys]
-    tmax = max(totals) or 1
+    ymax = nice_max(max(totals) or 1)
     def y(v): return T + ph - (v / ymax) * ph
-    def ty(t): return T + ph - (t / tmax) * ph * 0.82 - 6
-
-    allpos = sorted(n for k in keys for _, n in months[k] if n > 0)
-    hi = allpos[int(len(allpos) * 0.7)] if allpos else 1
+    pts = [(L + colw * i + colw / 2, y(t)) for i, t in enumerate(totals)]
+    base = T + ph
+    peak_i = max(range(len(totals)), key=lambda i: totals[i])
 
     o = []
-    o.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Segoe UI, Arial, sans-serif">')
+    o.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Segoe UI, Arial, sans-serif" text-rendering="geometricPrecision">')
     o.append('<defs>'
              '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0716"/><stop offset="1" stop-color="#1a0b33"/></linearGradient>'
-             '<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>'
-             '<filter id="gl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.5"/></filter>'
+             '<linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>'
+             '<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c084fc"/><stop offset="0.5" stop-color="#e879f9"/><stop offset="1" stop-color="#fb7185"/></linearGradient>'
+             '<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity="0.55"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient>'
+             '<filter id="gl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>'
+             f'<clipPath id="reveal"><rect x="0" y="0" width="0" height="{H}"><animate attributeName="width" from="0" to="{W}" dur="1.8s" fill="freeze"/></rect></clipPath>'
              '</defs>')
-    o.append(f'<rect width="{W}" height="{H}" rx="16" fill="url(#bg)" stroke="#4c1d95" stroke-opacity="0.6"/>')
-    o.append(f'<text x="{W/2}" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="url(#t)">{total} contributions, month by month</text>')
-    o.append(f'<text x="{W/2}" y="72" text-anchor="middle" font-size="13" fill="#a78bfa" letter-spacing="1.5">EACH DOT IS A DAY OF BUILDING  ·  THE LINE IS THE MONTHLY TOTAL</text>')
+    o.append(f'<rect width="{W}" height="{H}" rx="18" fill="url(#bg)" stroke="#6d28d9" stroke-opacity="0.45"/>')
+    o.append(f'<text x="{W/2}" y="52" text-anchor="middle" font-size="30" font-weight="800" fill="url(#ttl)">{total} contributions in the last year</text>')
+    o.append(f'<text x="{W/2}" y="82" text-anchor="middle" font-size="14" font-weight="600" fill="#a78bfa" letter-spacing="3">MONTH BY MONTH</text>')
+    o.append(f'<line x1="{W/2-26}" y1="96" x2="{W/2+26}" y2="96" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>')
 
-    step = max(1, ymax // 5)
+    step = max(1, ymax // 4)
     t = 0
     while t <= ymax:
         yy = y(t)
-        o.append(f'<line x1="{L}" y1="{yy}" x2="{W-R}" y2="{yy}" stroke="#a78bfa" stroke-opacity="{0.45 if t == 0 else 0.12}" stroke-width="1"/>')
-        o.append(f'<text x="{L-12}" y="{yy+4}" text-anchor="end" font-size="11" fill="#a78bfa">{t}</text>')
+        dash = "" if t == 0 else ' stroke-dasharray="3 7"'
+        o.append(f'<line x1="{L}" y1="{yy:.1f}" x2="{W-R}" y2="{yy:.1f}" stroke="#c4b5fd" stroke-opacity="{0.5 if t == 0 else 0.16}" stroke-width="1"{dash}/>')
+        o.append(f'<text x="{L-14}" y="{yy+5:.1f}" text-anchor="end" font-size="13" fill="#a78bfa">{t}</text>')
         t += step
 
-    pts = []
-    for i, k in enumerate(keys):
-        cx = L + colw * i + colw / 2
-        yy, mm = int(k[:4]), int(k[5:])
-        data = months[k]
-        active = [(d, n) for d, n in data if n > 0]
-        peak = max((n for _, n in active), default=0)
-        groups = {}
-        for d, n in active:
-            groups.setdefault(n, []).append(d)
-        peak_done = False
-        for n, ds in groups.items():
-            m = len(ds)
-            gap = 11
-            for j, d in enumerate(ds):
-                dx = (j - (m - 1) / 2) * gap
-                px, py = cx + dx, y(n)
-                if n == peak and not peak_done:
-                    peak_done = True
-                    o.append(f'<circle cx="{px}" cy="{py}" r="9" fill="#f0abfc" opacity="0.7" filter="url(#gl)"/>')
-                    o.append(f'<circle cx="{px}" cy="{py}" r="6.5" fill="#f0abfc" stroke="#ffffff" stroke-width="1.2"><title>{n} contributions on {d} (busiest day)</title></circle>')
-                elif n >= hi:
-                    o.append(f'<circle cx="{px}" cy="{py}" r="5.5" fill="#a855f7" stroke="#e9d5ff" stroke-width="0.8" opacity="0.95"><title>{n} contributions on {d}</title></circle>')
-                else:
-                    o.append(f'<circle cx="{px}" cy="{py}" r="5" fill="#9a92b5" opacity="0.55"><title>{n} contributions on {d}</title></circle>')
-        pts.append((cx, ty(totals[i]), totals[i]))
-        o.append(f'<text x="{cx}" y="{H-B+24}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#e9d5ff">{names[mm-1]}</text>')
-        o.append(f'<text x="{cx}" y="{H-B+41}" text-anchor="middle" font-size="11" fill="#fb7185">{totals[i]} total</text>')
-        o.append(f'<text x="{cx}" y="{H-B+57}" text-anchor="middle" font-size="10.5" fill="#a78bfa">{len(active)} active days</text>')
+    line = smooth(pts)
+    area = f"{line} L{pts[-1][0]:.1f},{base} L{pts[0][0]:.1f},{base} Z"
+    o.append('<g clip-path="url(#reveal)">')
+    o.append(f'<path d="{area}" fill="url(#ar)"/>')
+    o.append(f'<path d="{line}" fill="none" stroke="#a855f7" stroke-opacity="0.45" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#gl)"/>')
+    o.append(f'<path d="{line}" fill="none" stroke="url(#ln)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>')
+    o.append('</g>')
 
-    path = "M" + " L".join(f"{x:.1f},{yv:.1f}" for x, yv, _ in pts)
-    o.append(f'<path d="{path}" fill="none" stroke="#fb7185" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">'
-             '<animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.2s" fill="freeze"/></path>')
-    for x, yv, tot in pts:
-        o.append(f'<circle cx="{x:.1f}" cy="{yv:.1f}" r="6.5" fill="#fb7185" stroke="#0b0716" stroke-width="2"/>')
+    for i, ((x, yv), tot) in enumerate(zip(pts, totals)):
+        if tot > 0:
+            if i == peak_i:
+                o.append(f'<circle cx="{x:.1f}" cy="{yv:.1f}" r="15" fill="#fb7185" opacity="0.55" filter="url(#gl)"/>')
+                o.append(f'<circle cx="{x:.1f}" cy="{yv:.1f}" r="8.5" fill="#fff1f2" stroke="#fb7185" stroke-width="3.5"/>')
+                o.append(f'<rect x="{x-24:.1f}" y="{yv-42:.1f}" width="48" height="24" rx="12" fill="#fb7185"/>')
+                o.append(f'<text x="{x:.1f}" y="{yv-25:.1f}" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">{tot}</text>')
+            else:
+                o.append(f'<circle cx="{x:.1f}" cy="{yv:.1f}" r="6" fill="#0b0716" stroke="#e879f9" stroke-width="3"/>')
+                o.append(f'<text x="{x:.1f}" y="{yv-16:.1f}" text-anchor="middle" font-size="13" font-weight="700" fill="#f5d0fe">{tot}</text>')
+        else:
+            o.append(f'<circle cx="{x:.1f}" cy="{yv:.1f}" r="3.5" fill="#6d28d9" opacity="0.8"/>')
+        mm = int(keys[i][5:])
+        o.append(f'<text x="{x:.1f}" y="{base+28}" text-anchor="middle" font-size="14" font-weight="700" fill="#e9d5ff">{names[mm-1]}</text>')
+        o.append(f'<text x="{x:.1f}" y="{base+47}" text-anchor="middle" font-size="11.5" fill="#a78bfa">{active[i]} days</text>')
     o.append('</svg>')
     return "\n".join(o)
 

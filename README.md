@@ -77,10 +77,9 @@ Data Engineering · Data Processing · Intelligent Systems
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="assets/contributions.svg" alt="Contribution dots" width="95%"/>
-</p>
 
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
 **Curious by nature · Experimental by choice · Always evolving**
 
 </div>

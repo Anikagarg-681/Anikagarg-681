@@ -78,8 +78,11 @@ Data Engineering · Data Processing · Intelligent Systems
 ## GitHub Stats
 
 
-<!-- BEGIN ACTIVITY-GRAPH -->
-<!-- END ACTIVITY-GRAPH -->
+
+![Anika's Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Anikagarg-681&bg_color=21152F&color=E2D5EF&title_color=D8A7FF&line=A855F7&point=DCC5FF&area_color=9333EA&area=true&hide_border=true&radius=10&height=280&days=31&custom_title=Anika%27s%20Contribution%20Activity)
+
+
+
 **Curious by nature · Experimental by choice · Always evolving**
 
 </div>

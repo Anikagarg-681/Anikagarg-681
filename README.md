@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Never Stop Exploring" width="100%"/>
+<img src="assets/header.svg" alt="Never Stop Exploring" width="100%"/>
 
 <br/>
 

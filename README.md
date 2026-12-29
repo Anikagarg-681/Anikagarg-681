@@ -59,20 +59,32 @@ Data Engineering · Data Processing · Intelligent Systems
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/Anikagarg-681/architect-rag">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anikagarg-681&repo=architect-rag&title_color=A855F7&icon_color=A855F7&text_color=c9d1d9&border_color=4C1D95&bg_color=0d1117" />
-  </a>
-  <a href="https://github.com/Anikagarg-681/email-spam-detection">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anikagarg-681&repo=email-spam-detection&title_color=A855F7&icon_color=A855F7&text_color=c9d1d9&border_color=4C1D95&bg_color=0d1117" />
-  </a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top" style="border:1px solid #A855F7; background-color:#21152F; padding:16px;">
 
-**architect-rag**: an AI-powered RAG system for architecture knowledge, built with Python, the OpenAI API, FAISS, and custom retrieval pipelines.
+### architect-rag
 
-**email-spam-detection**: end-to-end spam detection using NLP, TF-IDF, and Logistic Regression, with a reusable inference pipeline.
+**AI-powered Architecture Knowledge System**
 
-<img src="assets/divider.svg" width="100%"/>
+A Retrieval-Augmented Generation system built using Python, OpenAI API, FAISS, and custom retrieval pipelines.
+
+[Explore Repository →](https://github.com/Anikagarg-681/architect-rag)
+
+</td>
+<td width="50%" valign="top" style="border:1px solid #A855F7; background-color:#21152F; padding:16px;">
+
+###  email-spam-detection
+
+**Intelligent Spam Detection**
+
+End-to-end spam detection using NLP, TF-IDF, and Logistic Regression, with a reusable inference pipeline.
+
+[Explore Repository →](https://github.com/Anikagarg-681/email-spam-detection)
+
+</td>
+</tr>
+</table>
 
 
 ## GitHub Stats
